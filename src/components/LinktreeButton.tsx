@@ -4,6 +4,22 @@ import { SiTiktok } from 'react-icons/si'
 
 export type LinktreeIcon = 'instagram' | 'facebook' | 'youtube' | 'tiktok' | 'x'
 
+export const LINKTREE_ICON_OPTIONS: LinktreeIcon[] = [
+  'instagram',
+  'facebook',
+  'youtube',
+  'tiktok',
+  'x',
+]
+
+export const LINKTREE_ICON_LABELS: Record<LinktreeIcon, string> = {
+  instagram: 'Instagram',
+  facebook: 'Facebook',
+  youtube: 'YouTube',
+  tiktok: 'TikTok',
+  x: 'X / Twitter',
+}
+
 interface LinktreeButtonProps {
   url: string
   label: string

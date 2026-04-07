@@ -10,10 +10,16 @@
   --text-muted: #c4d6df;
   --card-bg: rgba(9, 24, 39, 0.55);
   --card-border: rgba(255, 255, 255, 0.2);
+  --editor-bg: rgba(7, 21, 34, 0.62);
+  --editor-border: rgba(255, 255, 255, 0.15);
   --button-bg: rgba(255, 255, 255, 0.09);
   --button-bg-hover: rgba(255, 255, 255, 0.18);
   --button-border: rgba(255, 255, 255, 0.24);
   --button-border-hover: rgba(255, 255, 255, 0.38);
+  --field-bg: rgba(4, 16, 26, 0.72);
+  --field-border: rgba(196, 214, 223, 0.34);
+  --field-border-focus: rgba(247, 178, 103, 0.9);
+  --field-placeholder: rgba(196, 214, 223, 0.65);
   --focus-ring: #f7b267;
 }
 
