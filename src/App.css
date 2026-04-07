@@ -1,0 +1,213 @@
+.linktree-layout {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 20px 14px 28px;
+}
+
+.linktree-card {
+  width: min(100%, 420px);
+  border-radius: 28px;
+  padding: 22px 16px 18px;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  box-shadow: 0 24px 45px rgba(2, 8, 18, 0.45);
+  backdrop-filter: blur(14px);
+  animation: card-in 600ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+
+.linktree-profile {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.linktree-profile__avatar-ring {
+  width: 104px;
+  height: 104px;
+  margin: 0 auto 12px;
+  border-radius: 999px;
+  padding: 3px;
+  background: linear-gradient(135deg, #ffd166 0%, #f97316 52%, #22d3ee 100%);
+}
+
+.linktree-profile__avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  display: block;
+  border: 2px solid rgba(4, 15, 27, 0.75);
+}
+
+.linktree-profile__name {
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-family: var(--font-display);
+}
+
+.linktree-profile__bio {
+  margin: 10px auto 0;
+  max-width: 34ch;
+  color: var(--text-muted);
+  line-height: 1.45;
+  font-size: 0.92rem;
+}
+
+.linktree-links {
+  display: grid;
+  gap: 12px;
+}
+
+.linktree-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--button-border);
+  background: var(--button-bg);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+  opacity: 0;
+  animation: link-enter 420ms ease-out forwards;
+}
+
+.linktree-button:nth-child(1) {
+  animation-delay: 110ms;
+}
+
+.linktree-button:nth-child(2) {
+  animation-delay: 180ms;
+}
+
+.linktree-button:nth-child(3) {
+  animation-delay: 250ms;
+}
+
+.linktree-button:nth-child(4) {
+  animation-delay: 320ms;
+}
+
+.linktree-button:nth-child(5) {
+  animation-delay: 390ms;
+}
+
+.linktree-button:hover {
+  transform: translateY(-2px);
+  background: var(--button-bg-hover);
+  border-color: var(--button-border-hover);
+}
+
+.linktree-button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.linktree-button__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 1.24rem;
+  color: #041622;
+  flex-shrink: 0;
+}
+
+.linktree-button__icon--instagram {
+  background: linear-gradient(145deg, #f9ce34 0%, #ee2a7b 62%, #6228d7 100%);
+  color: #fff;
+}
+
+.linktree-button__icon--facebook {
+  background: linear-gradient(145deg, #4f8ff9 0%, #2f5ee6 100%);
+  color: #fff;
+}
+
+.linktree-button__icon--youtube {
+  background: linear-gradient(145deg, #ff5d5d 0%, #ff0000 100%);
+  color: #fff;
+}
+
+.linktree-button__icon--tiktok {
+  background: linear-gradient(145deg, #25f4ee 0%, #f8f8f8 48%, #fe2c55 100%);
+  color: #111;
+}
+
+.linktree-button__icon--x {
+  background: linear-gradient(145deg, #f5f5f5 0%, #dedede 100%);
+  color: #111;
+}
+
+.linktree-button__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 3px;
+}
+
+.linktree-button__title {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  line-height: 1.2;
+}
+
+.linktree-button__label {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.linktree-button__arrow {
+  font-size: 1.15rem;
+  opacity: 0.88;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .linktree-layout {
+    padding: 32px 20px;
+  }
+
+  .linktree-card {
+    padding: 28px 22px 22px;
+  }
+
+  .linktree-profile__name {
+    font-size: 1.62rem;
+  }
+
+  .linktree-profile__bio {
+    font-size: 0.95rem;
+  }
+
+  .linktree-button {
+    padding: 15px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .linktree-card,
+  .linktree-button {
+    animation: none;
+  }
+
+  .linktree-button {
+    opacity: 1;
+  }
+
+  .linktree-button:hover {
+    transform: none;
+  }
+}

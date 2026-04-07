@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Sora:wght@500;600;700&display=swap');
+
+:root {
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --font-display: 'Sora', 'Segoe UI', sans-serif;
+  --bg-start: #071a2f;
+  --bg-middle: #0f3c53;
+  --bg-end: #14616a;
+  --text-primary: #f5f8fa;
+  --text-muted: #c4d6df;
+  --card-bg: rgba(9, 24, 39, 0.55);
+  --card-border: rgba(255, 255, 255, 0.2);
+  --button-bg: rgba(255, 255, 255, 0.09);
+  --button-bg-hover: rgba(255, 255, 255, 0.18);
+  --button-border: rgba(255, 255, 255, 0.24);
+  --button-border-hover: rgba(255, 255, 255, 0.38);
+  --focus-ring: #f7b267;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(780px 520px at 10% 8%, rgba(255, 186, 96, 0.35), transparent 60%),
+    radial-gradient(900px 560px at 90% 0%, rgba(34, 211, 238, 0.3), transparent 65%),
+    linear-gradient(155deg, var(--bg-start) 0%, var(--bg-middle) 48%, var(--bg-end) 100%);
+}
